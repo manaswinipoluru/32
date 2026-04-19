@@ -1,0 +1,165 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #0c0c0c;
+  background-color: #ffffff;
+}
+
+/* spacing */
+.layout_padding {
+  padding: 75px 0;
+}
+
+.layout_padding2 {
+  padding: 45px 0;
+}
+
+.layout_padding2-top {
+  padding-top: 45px;
+}
+
+.layout_padding2-bottom {
+  padding-bottom: 45px;
+}
+
+.layout_padding-top {
+  padding-top: 75px;
+}
+
+.layout_padding-bottom {
+  padding-bottom: 75px;
+}
+
+/* headings */
+.heading_container {
+  display: flex;
+}
+
+.heading_container h2 {
+  font-weight: bold;
+  color: #050000;
+  padding: 3px 10px;
+  border-bottom: 1px solid #000000;
+}
+
+/* header */
+.hero_area {
+  height: 100vh;
+  background-image: url(../images/car.jpg);
+  background-size: cover;
+}
+
+.sub_page .hero_area {
+  height: auto;
+}
+
+.custom_nav-container.navbar-expand-lg .navbar-nav .nav-item .nav-link {
+  padding: 10px 30px;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+/* links */
+a {
+  text-decoration: none;
+}
+
+/* buttons */
+.btn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+/* slider */
+.slider_section {
+  height: calc(100% - 80px);
+  display: flex;
+  align-items: center;
+}
+
+.slider_section .detail-box {
+  color: #ffffff;
+}
+
+.slider_section .detail-box h1 span {
+  color: #e93f1a;
+}
+
+/* footer */
+.footer_section {
+  padding: 20px;
+  background-color: #1d1d1d;
+}
+
+.footer_section p {
+  color: #ffffff;
+  text-align: center;
+}
+
+/* ================= CHATBOT STYLES ================= */
+
+#chatbox {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 280px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0px 0px 12px rgba(0,0,0,0.25);
+  z-index: 9999;
+}
+
+/* messages */
+#messages {
+  height: 180px;
+  overflow-y: auto;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+#messages p {
+  margin: 5px 0;
+}
+
+/* ================= PROMPT BUTTONS ================= */
+
+#chat-options {
+  margin-bottom: 10px;
+}
+
+#chat-options button {
+  margin: 3px;
+  padding: 5px 8px;
+  font-size: 12px;
+  background-color: #eeeeee;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#chat-options button:hover {
+  background-color: #dddddd;
+}
+
+/* input */
+#userInput {
+  width: 65%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* send button */
+#chatbox button {
+  padding: 6px 10px;
+  background-color: #e93f1a;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#chatbox button:hover {
+  background-color: #c83212;
+}
